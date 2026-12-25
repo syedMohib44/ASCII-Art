@@ -1,6 +1,6 @@
-# Jal Mahal — Halftone Palace Scene
+# Mahal
 
-A self-contained, interactive palace scene rendered as colored halftone dots on an HTML Canvas. The scene features a large central onion dome, four corner pillars topped with miniature chhatri domes, drifting mist, birds, a moving boat, and switchable sunrise/day and night scenery.
+This project was made with inference engine that I am working using Nvidia Nemotron 0.6B opensource model with Hermes agent. The specs on which it this inference engine being used is `M1 macbook pro with 8GB RAM and 512 SSD`. Though its not the one shot prompt but seems quite promising with the low end machine and some this much smaller model. The motivation to create this is to have llms running on local low end machines which solves bigger problems for devs and others.
 
 The project uses vanilla HTML, CSS, and JavaScript. No npm packages, build step, or external runtime libraries are required.
 
@@ -9,13 +9,6 @@ The project uses vanilla HTML, CSS, and JavaScript. No npm packages, build step,
 1. Keep `index.html` in the project folder.
 2. Open `index.html` in a modern browser (Chrome, Firefox, Safari, or Edge).
 
-Alternatively, start a local development server from the project folder:
-
-```bash
-python -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
 
 ## Controls
 
